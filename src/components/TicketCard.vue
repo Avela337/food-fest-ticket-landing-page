@@ -1,5 +1,5 @@
 <script setup>
-// Define strict component prop structure
+
 defineProps({
   ticket: {
     type: Object,
@@ -30,7 +30,7 @@ const emit = defineEmits(['toggle-favorite']);
       </li>
     </ul>
 
-    <!-- Flexible card actions using event emits -->
+    
     <div class="card-actions">
       <button 
         @click="emit('toggle-favorite', ticket.id)" 
