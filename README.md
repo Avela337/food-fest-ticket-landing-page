@@ -1,4 +1,4 @@
-) (Recommended version: 18.x or higher)
+
 
 ### Installation
 
