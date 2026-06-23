@@ -30,7 +30,10 @@ const emit = defineEmits(['toggle-favorite']);
       </li>
     </ul>
 
+<<<<<<< HEAD
     
+=======
+>>>>>>> 7051be868bd45b7c92b5f37a586d0aaa4e89376a
     <div class="card-actions">
       <button 
         @click="emit('toggle-favorite', ticket.id)" 
